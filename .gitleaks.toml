@@ -1,0 +1,13 @@
+title = "gitleaks config for strategy-replicator"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Files where pattern matches are expected and harmless"
+paths = [
+  '''(.*?)\.env\.example$''',
+  '''(.*?)README\.md$''',
+  '''(.*?)SECURITY\.md$''',
+  '''(.*?)PRIVACY\.md$''',
+]
